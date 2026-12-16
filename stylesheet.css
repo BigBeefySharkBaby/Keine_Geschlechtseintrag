@@ -21,7 +21,7 @@ main{
 }
 
 #title{
-    margin-top:10%;
+    margin-top:9%;
     text-align: center;
    
 }
@@ -152,6 +152,7 @@ nav{
 
     display: flex;
     justify-content: space-around;
+    
 }
 
 button{
