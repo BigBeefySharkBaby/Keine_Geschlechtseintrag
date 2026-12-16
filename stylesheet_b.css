@@ -1,0 +1,337 @@
+body{
+    background: #dbbef7;
+  
+  --s: 5px; /* control the size */
+  
+  --g: repeating-conic-gradient(#bea6d4 0 20%,#dbbef7 0 70%) 0/;
+  background:
+    var(--g) calc(1*var(--s)) calc(7*var(--s)),
+    var(--g) calc(2*var(--s)) calc(5*var(--s)),
+    var(--g) calc(3*var(--s)) calc(3*var(--s)),
+    var(--g) calc(5*var(--s)) calc(2*var(--s)),
+    var(--g) calc(7*var(--s)) calc(1*var(--s));
+  background-blend-mode: lighten;
+}
+
+
+main{
+    width: 70%;
+    margin: auto;
+    ::selection { background: rgb(163, 255, 71); color: #000000; }
+}
+
+#title{
+    margin-top:9%;
+    text-align: center;
+   
+}
+#box{
+    display: flex;
+    justify-content: center;
+   margin-top: -10%;
+}
+
+#rest{
+       color: #dbbef7 ;
+    padding: 1%;
+    font-size: 3em;
+    background: #000000;
+  
+  --s: 20px; /* control the size */
+  
+  --g: repeating-conic-gradient(#8a8a8a 0 0.1%,black 0 99%) 0/;
+  background:
+    var(--g) calc(1*var(--s)) calc(7*var(--s)),
+    var(--g) calc(2*var(--s)) calc(5*var(--s)),
+    var(--g) calc(3*var(--s)) calc(3*var(--s)),
+    var(--g) calc(5*var(--s)) calc(2*var(--s)),
+    var(--g) calc(7*var(--s)) calc(1*var(--s));
+  background-blend-mode: lighten;
+
+    width: fit-content;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 3%;
+    margin-top: 15%;
+     transform: rotate(1deg);
+     z-index: -10;
+}
+
+
+
+
+#kein{
+    
+    margin-bottom: -7%;
+   position:absolute;
+    font-size: 5em;
+    width: fit-content;
+    padding: 0.2%;
+    transform: rotate(-7deg);
+    z-index: 10;
+      display: flex;
+  align-items: center;
+    
+}
+
+.letters{
+    margin: 2%;
+     background-color: rgb(163, 255, 71);
+ 
+     filter: drop-shadow(2px 2px 0px rgb(30, 30, 30));
+      color:rgb(30, 30, 30) ;
+      border: black;
+      border-style: solid;
+      border-width: 1px;
+      
+}
+
+
+#unterschreiben{
+  position:relative;
+  transform: rotate(-5deg);
+  margin:1%;
+  z-index: 999999;
+  background-color: #ce9bfe;
+}
+
+
+#language{
+    background-color: #ce9bfe;
+    position: absolute;
+    top: 7px;
+    right: 7px;
+}
+
+#up{
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  display: none;
+}
+
+
+nav{
+
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+button{
+    background-color: rgb(163, 255, 71);
+margin: auto;
+font-size: xx-large;
+    padding: 0.5%;
+    filter: drop-shadow(2px 2px 0px rgb(30, 30, 30));
+    color:rgb(30, 30, 30) ;
+    font-family:Manifont;
+    border-radius: 9px;
+    width: fit-content;
+    border-width: 3
+1px;
+    border-color: black;
+    border-style: solid;
+    text-align: center;
+   
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.smaller{
+  font-size: x-large;
+  background-color: #ce9bfe;
+ 
+}
+
+.frage{
+    color: #dbbef7 ;
+    padding: 1%;
+    font-size: 1.5em;
+    background-color:rgb(30, 30, 30) ;
+    
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    font-family: Manifont;
+    margin: 3%;
+    
+}
+
+
+
+p{
+    background: #dbbef7;
+    font-family: Manifont,Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    hyphens: auto; 
+	text-align: justify
+}
+
+.ueberschrift{
+      color: black ;
+    padding: 2%;
+    font-size: 3em;
+    background-color:rgb(163, 255, 71) ;
+    
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    font-family: Manifont;
+    margin-top: 15%;
+       filter: drop-shadow(2px 2px 0px rgb(30, 30, 30));
+      color:rgb(30, 30, 30) ;
+      border: black;
+      border-style: solid;
+      border-width: 1px;
+    
+}
+
+
+
+
+
+
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.great-vibes-regular {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.chango-regular {
+  font-family: "Chango", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.niconne-regular {
+  font-family: "Niconne", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.margarine-regular {
+  font-family: "Margarine", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: Gilbert;
+  src: url(gilbert.bold-preview5.otf);
+}
+
+@font-face {
+  font-family: Adelphe;
+  src: url(fonts_bbb/Adelphe-FlorealBold.ttf);
+}
+
+@font-face {
+  font-family: Adelphe2;
+  src: url(fonts_bbb/Adelphe-GerminalSemiBoldItalic.ttf);
+}
+
+@font-face {
+  font-family: Armus;
+  src: url(fonts_bbb/Armus-100.ttf);
+}
+
+@font-face {
+  font-family: Karrik;
+  src: url(fonts_bbb/BBB_Karrik.ttf);
+}
+
+@font-face {
+  font-family: Love;
+  src: url(fonts_bbb/BBBLove&Rage-LOVE.ttf);
+}
+
+
+@font-face {
+  font-family: Manifont;
+  src: url(fonts_bbb/BBBManifontGrotesk-BookItalic.ttf);
+}
+
+
+@font-face {
+  font-family: Crozet;
+  src: url(fonts_bbb/Crozet-Regular.ttf);
+}
+
+
+@font-face {
+  font-family: Fixelpont;
+  src: url(fonts_bbb/fixelPont-rounded.ttf);
+}
+
+
+@font-face {
+  font-family: Garabosse;
+  src: url(fonts_bbb/Garabosse-Perle.ttf);
+}
+
+@font-face {
+  font-family: Insolente;
+  src: url(fonts_bbb/Insolente-Regular.ttf);
+}
+
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.Stimme{
+  margin: 5%;
+  p{
+    background-color:#ce9bfe;
+    padding: 1%;
+ filter: drop-shadow(2px 2px 0px rgb(30, 30, 30));
+      color:rgb(30, 30, 30) ;
+      border: black;
+      border-style: solid;
+      border-width: 1px;
+  }
+}
+
